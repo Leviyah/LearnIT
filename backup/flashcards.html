@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LearnIT Flashcards</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+     <header class="main-header">
+        <div class="left-header">
+            <a href="#" class="logo font-fredoka">LearnIT</a>
+            <span class="subtext">Study with IT</span>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <a href="index.html" class="nav-link"><i class="fa fa-home"></i> Start</a>
+        <a href="lesson.html" class="nav-link"><i class="fa fa-book"></i> Lessons</a>
+        <a href="flashcards.html" class="nav-link"><i class="fa fa-graduation-cap"></i> Flashcards</a>
+    </nav>
+
+     <section class="hero-banner">
+        <div class="hero-content">
+        <h1>StudyIT <span class="font-fredoka">Web Development</span></h1>
+        <p>Interactive flashcards to learn HTML & CSS easily.</p>
+        </div>
+    </section>
+
+
+    <details>
+  <summary class="container-title">HTML Basics</summary>
+  <div class="card-list">
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What does HTML stand for?</h4></div>
+        <div class="card-back"><p>HTML stands for HyperText Markup Language, the standard language for creating webpages.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What does HTML do?</h4></div>
+        <div class="card-back"><p>HTML provides the structure of a webpage using elements (tags) to organize text, images, and links.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+    <div class="card-inner">
+        <div class="card-front"><h4>Show a basic HTML example.</h4></div>
+        <div class="card-back">
+            <pre class="html-example">
+                &lt;!DOCTYPE html&gt;
+                &lt;html&gt;
+                &lt;head&gt;&lt;title&gt;My First Web Page&lt;/title&gt;&lt;/head&gt;
+                &lt;body&gt;
+                &lt;h1&gt;Hello, World!&lt;/h1&gt;
+                &lt;p&gt;Welcome to my website.&lt;/p&gt;
+                &lt;/body&gt;
+                &lt;/html&gt;
+            </pre>
+        </div>
+    </div>
+    </article>
+
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is &lt;!DOCTYPE html&gt;?</h4></div>
+        <div class="card-back"><p>It tells the browser that the document is written in HTML5.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the &lt;html&gt; tag?</h4></div>
+        <div class="card-back"><p>The root element that contains all HTML code.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the &lt;head&gt; section for?</h4></div>
+        <div class="card-back"><p>It contains metadata, the page title, styles, and scripts.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What goes inside &lt;body&gt;?</h4></div>
+        <div class="card-back"><p>All visible content of the webpage: text, images, links, etc.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>How are HTML tags written?</h4></div>
+        <div class="card-back"><p>With angle brackets &lt;&gt;, usually in pairs like &lt;p&gt; and &lt;/p&gt;.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What do &lt;h1&gt; to &lt;h6&gt; represent?</h4></div>
+        <div class="card-back"><p>Headings, where &lt;h1&gt; is the largest and &lt;h6&gt; the smallest.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What does &lt;p&gt; do?</h4></div>
+        <div class="card-back"><p>It defines a paragraph of text.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What does &lt;br&gt; do?</h4></div>
+        <div class="card-back"><p>Creates a line break (no closing tag).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What does &lt;hr&gt; do?</h4></div>
+        <div class="card-back"><p>Inserts a horizontal line (no closing tag).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the &lt;a&gt; tag used for?</h4></div>
+        <div class="card-back"><p>Creating links.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the &lt;img&gt; tag for?</h4></div>
+        <div class="card-back"><p>Displays an image.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the difference between &lt;ul&gt; and &lt;ol&gt;?</h4></div>
+        <div class="card-back"><p>&lt;ul&gt; = unordered list (bullets)<br>&lt;ol&gt; = ordered list (numbers)</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is &lt;table&gt; used for?</h4></div>
+        <div class="card-back"><p>Creating tables using &lt;table&gt;, &lt;tr&gt;, and &lt;td&gt;.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What are attributes in HTML?</h4></div>
+        <div class="card-back"><p>Extra information inside an opening tag that modifies an element.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+  <div class="card-inner">
+    <div class="card-front"><h4>Example of an attribute:</h4></div>
+    <div class="card-back">
+      <pre class="html-example">
+        &lt;a href="https://google.com"&gt;Go to Google&lt;/a&gt;
+        href = attribute name
+        URL = attribute value
+      </pre>
+    </div>
+  </div>
+</article>
+
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is nesting in HTML?</h4></div>
+        <div class="card-back"><p>Placing one tag inside another.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>How do you write a comment in HTML?</h4></div>
+        <div class="card-back"><p>&lt;!-- This is a comment --&gt;</p></div>
+      </div>
+    </article>
+  </div>
+</details>
+
+<details>
+  <summary class="container-title">CSS Styling</summary>
+  <div class="card-list">
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is CSS?</h4></div>
+        <div class="card-back"><p>CSS (Cascading Style Sheets) controls the design, layout, and appearance of web pages. HTML structures the content; CSS styles it.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the purpose of CSS?</h4></div>
+        <div class="card-back"><p>
+Separate content (HTML) from design (CSS)<br>
+Make web pages visually appealing<br>
+Keep styling consistent and easy to update
+        </p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is Inline CSS?</h4></div>
+        <div class="card-back"><p>CSS written inside an HTML tag using the style attribute.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is Internal CSS?</h4></div>
+        <div class="card-back"><p>CSS written inside a &lt;style&gt; tag within the &lt;head&gt; section of an HTML file.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is External CSS?</h4></div>
+        <div class="card-back"><p>CSS written in a separate .css file and linked using a &lt;link&gt; tag.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: color</h4></div>
+        <div class="card-back"><p>Changes text color.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: background-color</h4></div>
+        <div class="card-back"><p>Sets the background color.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: font-size</h4></div>
+        <div class="card-back"><p>Changes the text size.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: font-family</h4></div>
+        <div class="card-back"><p>Changes the font style.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: text-align</h4></div>
+        <div class="card-back"><p>Aligns text (left, center, right).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: margin</h4></div>
+        <div class="card-back"><p>Space outside an element.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: padding</h4></div>
+        <div class="card-back"><p>Space inside an element.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Property: border</h4></div>
+        <div class="card-back"><p>Adds a border around an element.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Selector: Element</h4></div>
+        <div class="card-back"><p>Targets all HTML elements of that type.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Selector: Class</h4></div>
+        <div class="card-back"><p>Targets elements with a specific class name.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>CSS Selector: ID</h4></div>
+        <div class="card-back"><p>Targets the element with a specific ID.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the CSS Box Model?</h4></div>
+        <div class="card-back"><p>The box model describes how elements are structured using content, padding, border, and margin.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>How do you write a comment in CSS?</h4></div>
+        <div class="card-back">
+          <pre class="css-example">/* This is a comment */</pre>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What are common CSS units?</h4></div>
+        <div class="card-back"><p>px – pixels<br> % – percentage<br> em – relative to font size<br> rem – relative to root font size</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What does the CSS display property do?</h4></div>
+        <div class="card-back"><p>It controls how elements appear (block, inline, inline-block, flex, etc.).</p></div>
+      </div>
+    </article>
+
+  </div>
+</details>
+
+
+<details>
+  <summary class="container-title">JavaScript Basics</summary>
+  <div class="card-list">
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>JavaScript definition</h4></div>
+        <div class="card-back"><p>A programming language used to make web pages interactive.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Where JavaScript runs</h4></div>
+        <div class="card-back"><p>In web browsers and on servers using Node.js.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Purpose of console.log</h4></div>
+        <div class="card-back"><p>Displays output in the browser console.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Definition of a variable</h4></div>
+        <div class="card-back"><p>A container used to store data values.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Ways to declare variables</h4></div>
+        <div class="card-back"><p>var, let, and const.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a string</h4></div>
+        <div class="card-back"><p>Text enclosed in quotes.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Number data type</h4></div>
+        <div class="card-back"><p>Numeric values like 5, 3.14, or 1000.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Boolean data type</h4></div>
+        <div class="card-back"><p>Represents true or false.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is an array?</h4></div>
+        <div class="card-back"><p>A list of values stored in one variable.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Example of an array</h4></div>
+        <div class="card-back"><p>let fruits = ["apple", "banana", "orange"];</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>JavaScript object</h4></div>
+        <div class="card-back"><p>A collection of key–value pairs.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a function?</h4></div>
+        <div class="card-back"><p>A block of code designed to perform a task.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Example of function syntax</h4></div>
+        <div class="card-back"><p>function greet() {<br>  console.log("Hello!");<br>}</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is an event</h4></div>
+        <div class="card-back"><p>An action like clicking or typing detected by the browser.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>document.getElementById</h4></div>
+        <div class="card-back"><p>Selects an HTML element using its ID.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>DOM definition</h4></div>
+        <div class="card-back"><p>Represents the structure of a webpage.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What are operators</h4></div>
+        <div class="card-back"><p>Symbols used to perform operations like +, -, *, /.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Meaning of ===</h4></div>
+        <div class="card-back"><p>Strict equality that compares value and type.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Definition of a loop</h4></div>
+        <div class="card-back"><p>Repeats a block of code multiple times.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>For loop meaning</h4></div>
+        <div class="card-back"><p>A loop that runs a specific number of times.</p></div>
+      </div>
+    </article>
+
+  </div>
+</details>
+
+<details>
+  <summary class="container-title">Web Development Basics</summary>
+  <div class="card-list">
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is web development?</h4></div>
+        <div class="card-back"><p>The process of building and maintaining websites, including structure, design, and functionality.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is front-end development?</h4></div>
+        <div class="card-back"><p>The part of web development that deals with everything the user sees (UI). Uses HTML, CSS, and JavaScript.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is back-end development?</h4></div>
+        <div class="card-back"><p>Focuses on server logic, databases, APIs, and handling data behind the scenes.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>Who is a full-stack developer?</h4></div>
+        <div class="card-back"><p>Someone skilled in both front-end and back-end development.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a programming language?</h4></div>
+        <div class="card-back"><p>A language used to give instructions to a computer to perform tasks.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is HTML used for?</h4></div>
+        <div class="card-back"><p>HTML structures the content of a webpage (text, images, links).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is CSS used for?</h4></div>
+        <div class="card-back"><p>CSS styles and formats the webpage—colors, layout, fonts, spacing.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is JavaScript?</h4></div>
+        <div class="card-back"><p>A language used to make web pages interactive (animations, forms, dynamic content).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a web framework?</h4></div>
+        <div class="card-back"><p>Pre-written code libraries that speed up development. Example: React, Angular.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is responsive web design?</h4></div>
+        <div class="card-back"><p>Designing websites to adapt to different screen sizes (phone, tablet, desktop).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What languages are used for front-end?</h4></div>
+        <div class="card-back"><p>HTML, CSS, and JavaScript.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What languages are used for back-end?</h4></div>
+        <div class="card-back"><p>Examples: PHP, Python, Java, Node.js, Ruby.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a web browser?</h4></div>
+        <div class="card-back"><p>A software used to display websites (Chrome, Firefox, Edge).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a web server?</h4></div>
+        <div class="card-back"><p>A computer that stores and delivers web pages to users.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a database?</h4></div>
+        <div class="card-back"><p>A system used to store and manage data.<br>Examples: MySQL, MongoDB.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is an API?</h4></div>
+        <div class="card-back"><p>A system that allows two applications to communicate and exchange data.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is a domain name?</h4></div>
+        <div class="card-back"><p>The address of a website on the internet (example: google.com).</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is website hosting?</h4></div>
+        <div class="card-back"><p>A service that stores your website files and makes them available online.</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is the difference between HTTP and HTTPS?</h4></div>
+        <div class="card-back"><p>HTTP: Standard protocol<br>HTTPS: Secure version with encryption (more safe)</p></div>
+      </div>
+    </article>
+
+    <article class="card" tabindex="0">
+      <div class="card-inner">
+        <div class="card-front"><h4>What is Git used for?</h4></div>
+        <div class="card-back"><p>Tracking changes in code and managing project versions.</p></div>
+      </div>
+    </article>
+
+  </div>
+</details>
+
+
+
+
+
+
+
+
+
+  <footer class="site-footer">
+    Made with careful effort by LearnIT Team &copy; 2025
+  </footer>
+
+  
+  <script>
+    const cards = document.querySelectorAll('.card');
+    cards.forEach(card => card.addEventListener('click', () => {
+      card.querySelector('.card-inner').classList.toggle('flipped');
+    }));
+  </script>
+</body>
+</html>
+

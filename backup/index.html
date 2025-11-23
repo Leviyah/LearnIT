@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LearnIT | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="page-home">
+    <div class="top-banner">A place to study and have fun!</div>
+
+    <header class="main-header">
+        <div class="left-header">
+            <a href="#" class="logo font-fredoka">LearnIT</a>
+            <span class="subtext">Study with IT</span>
+        </div>
+    </header>
+
+    <nav class="category-nav">
+        <a href="index.html" class="nav-link active"><i class="fa fa-home"></i> Start</a>
+        <a href="lesson.html" class="nav-link"><i class="fa fa-book"></i> Lessons</a>
+        <a href="flashcards.html" class="nav-link"><i class="fa fa-graduation-cap"></i> Flashcards</a>
+    </nav>
+
+    <section class="hero-banner">
+        <div class="hero-content">
+            <h1>Welcome to <span class="font-fredoka">LearnIT</span></h1>
+            <p>Your ultimate destination for <i>fun</i> and <i>interactive</i> learning!</p>
+            <button class="get-started-btn" onclick="document.getElementById('flashcards').scrollIntoView({ behavior: 'smooth' });">Start Learning</button>
+        </div>
+    </section>
+
+    <section class="subject-cards">
+        <div class="container-title dev"><h3>Web Development</h3></div>
+        <div class="container-title basics"><h3>Web Basics</h3></div>
+        <div class="container-title chance"><h3>Coming Soon</h3></div>
+    </section>
+
+    <h3 class="section-title" id="flashcards">Try These Flashcards!</h3>
+
+    <section class="card-list">
+        <div class="card"><div class="card-inner"><div class="card-front"><h4>HTML stands for?</h4></div><div class="card-back">HyperText Markup Language</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front"><h4>CSS is used for?</h4></div><div class="card-back">Styling and layout of web pages</div></div></div>
+
+        <div class="card"><div class="card-inner"><div class="card-front"><h4>What does &lt;a&gt; tag do?</h4></div><div class="card-back">Creates a hyperlink to another page or location</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front"><h4>CSS property for text color?</h4></div><div class="card-back">color</div></div></div>
+    </section>
+
+    <footer class="site-footer">&copy; 2025 QuizUlit?. All rights reserved.</footer>
+</body>
+</html>
